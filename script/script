@@ -1,0 +1,18 @@
+gcloud compute instances create box-51 \
+  --source-machine-image=vm-with-cookie-fpt \
+  --zone=us-central1-a
+
+gcloud compute instances list
+
+  
+gcloud compute ssh box-43 --zone=us-central1-a
+
+sudo su -c "cd .. && cd abrown && bash"
+ 
+su abrown 
+byobu 
+. ./venv/bin/activate && ./run.sh
+
+sed -i 's|https://www.youtube.com/@WildEarth|https://www.youtube.com/@ScenicRelaxationFilms|' run.sh
+
+
